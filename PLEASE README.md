@@ -1,0 +1,1 @@
+To use it, click on the Gta VI.bat file; it will look like System32 is being deleted. If you can't close the 'YOU ARE IN IDIOT' tabs, please close them by pressing Ctrl+Shift+Esc at the same time. DO THIS TO YOUR LITTLE BROTHER! 😈
